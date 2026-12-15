@@ -3,9 +3,9 @@
 # Contributor: Norbert Preining <norbert@preining.info>
 
 pkgname=intel-lpmd
-_commit='b35a559868932a05523137623a90f9b855bb6d86'
-pkgver=0.1.1.r0.gb35a559
-pkgrel=2
+_commit=907f0ddf46e9ea0932b790ec9b7a7b6da74368d5
+pkgver=0.1.1.r60.g907f0dd
+pkgrel=1
 pkgdesc="Intel Low Power Mode Daemon"
 arch=('x86_64')
 url="https://github.com/intel/intel-lpmd"
